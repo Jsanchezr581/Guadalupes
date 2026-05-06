@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guadalupe's — Authentic Mexican Restaurant | Milbank, SD</title>
+  <meta name="description" content="Guadalupe's serves authentic, homemade Mexican cooking in Milbank, SD. Enjoy street tacos, burritos, homemade tortillas, Mexican fruit drinks, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600&family=Pacifico&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav" id="navbar">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-icon">🌮</span>
+        <span class="nav__logo-text">Guadalupe's</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about"   data-i18n="nav-about">About</a></li>
+        <li><a href="#menu"    data-i18n="nav-menu">Menu</a></li>
+        <li><a href="#reviews" data-i18n="nav-reviews">Reviews</a></li>
+        <li><a href="#gallery" data-i18n="nav-gallery">Gallery</a></li>
+        <li><a href="#hours"   data-i18n="nav-hours">Hours</a></li>
+        <li><a href="#contact" class="nav__cta" data-i18n="nav-contact">Order / Contact</a></li>
+        <li>
+          <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+            <span class="lang-toggle__label" id="langLabel">ES</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__pattern"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow" data-i18n="hero-eyebrow">Authentic Homemade Mexican Cooking</p>
+      <h1 class="hero__title">Guadalupe's</h1>
+      <p class="hero__subtitle" data-i18n-html="hero-subtitle">
+        Freshly made tortillas, bold flavors, and the warmth of home —<br />
+        right here in Milbank, South Dakota.
+      </p>
+      <div class="hero__actions">
+        <a href="#menu"  class="btn btn--primary" data-i18n="hero-btn-menu">See Our Menu</a>
+        <a href="#hours" class="btn btn--outline"  data-i18n="hero-btn-hours">Hours &amp; Location</a>
+      </div>
+      <div class="hero__badges">
+        <div class="badge">
+          <span class="badge__number">4.8</span>
+          <span class="badge__stars">★★★★★</span>
+          <span class="badge__label" data-i18n="badge-food">Food</span>
+        </div>
+        <div class="badge">
+          <span class="badge__number">5.0</span>
+          <span class="badge__stars">★★★★★</span>
+          <span class="badge__label" data-i18n="badge-atmosphere">Atmosphere</span>
+        </div>
+        <div class="badge">
+          <span class="badge__number">4.6</span>
+          <span class="badge__stars">★★★★★</span>
+          <span class="badge__label" data-i18n="badge-service">Service</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span data-i18n="hero-scroll">Scroll to explore</span>
+      <div class="hero__scroll-arrow"></div>
+    </div>
+    <!-- Decorative papel picado flags -->
+    <div class="picado" aria-hidden="true">
+      <div class="picado__flag picado__flag--red"></div>
+      <div class="picado__flag picado__flag--green"></div>
+      <div class="picado__flag picado__flag--gold"></div>
+      <div class="picado__flag picado__flag--red"></div>
+      <div class="picado__flag picado__flag--green"></div>
+      <div class="picado__flag picado__flag--gold"></div>
+      <div class="picado__flag picado__flag--red"></div>
+      <div class="picado__flag picado__flag--green"></div>
+      <div class="picado__flag picado__flag--gold"></div>
+      <div class="picado__flag picado__flag--red"></div>
+      <div class="picado__flag picado__flag--green"></div>
+      <div class="picado__flag picado__flag--gold"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__visual">
+          <div class="about__emblem">
+            <div class="about__emblem-inner">
+              <span class="about__emblem-icon">🌺</span>
+              <span class="about__emblem-text">Hecho con<br/>Amor</span>
+            </div>
+          </div>
+          <div class="about__stat-card">
+            <span class="about__stat-num">42+</span>
+            <span class="about__stat-label" data-i18n="about-stat">Happy Reviews</span>
+          </div>
+        </div>
+        <div class="about__copy">
+          <p class="section__eyebrow" data-i18n="about-eyebrow">Our Story</p>
+          <h2 class="section__title" data-i18n-html="about-title">Sabor de casa.<br /><em>The taste of home.</em></h2>
+          <p class="about__text" data-i18n-html="about-text1">
+            At Guadalupe's, every dish is a labor of love. We believe great Mexican food starts with great ingredients — and with hands that know the craft. From our handmade tortillas pressed fresh each day, to our vibrant Mexican fruit drinks and snow cones, everything is made the way it's meant to be: <strong>authentic and from scratch</strong>.
+          </p>
+          <p class="about__text" data-i18n="about-text2">
+            Located in the heart of Milbank at 105 S Main St, we're your neighborhood spot for a quick, delicious lunch or a full catered event. Come as you are and leave full and happy.
+          </p>
+          <div class="about__highlights">
+            <div class="highlight">
+              <span class="highlight__icon">🫓</span>
+              <span data-i18n="about-h1">Handmade Tortillas</span>
+            </div>
+            <div class="highlight">
+              <span class="highlight__icon">🥤</span>
+              <span data-i18n="about-h2">Mexican Fruit Drinks</span>
+            </div>
+            <div class="highlight">
+              <span class="highlight__icon">🍧</span>
+              <span data-i18n="about-h3">Mexican Snow Cones</span>
+            </div>
+            <div class="highlight">
+              <span class="highlight__icon">🎉</span>
+              <span data-i18n="about-h4">Catering Available</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <p class="section__eyebrow" data-i18n="menu-eyebrow">What We Serve</p>
+      <h2 class="section__title" data-i18n="menu-title">Our Menu</h2>
+      <p class="section__subtitle" data-i18n="menu-subtitle">Fresh, bold, and made with love. Every bite tells a story.</p>
+
+      <div class="menu__tabs" role="tablist">
+        <button class="menu__tab menu__tab--active" data-category="mains"    role="tab" data-i18n="tab-mains">Main Dishes</button>
+        <button class="menu__tab"                   data-category="drinks"   role="tab" data-i18n="tab-drinks">Drinks &amp; Desserts</button>
+        <button class="menu__tab"                   data-category="catering" role="tab" data-i18n="tab-catering">Catering</button>
+      </div>
+
+      <div class="menu__grid" id="menuGrid">
+
+        <!-- MAINS -->
+        <div class="menu-item" data-category="mains">
+          <div class="menu-item__icon">🌮</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name" data-i18n="item-tacos-name">Street Tacos</h3>
+            <p class="menu-item__desc"  data-i18n="item-tacos-desc">Soft corn tortillas topped with your choice of filling, fresh cilantro, onion, and salsa verde.</p>
+            <span class="menu-item__tag" data-i18n="tag-favorite">Fan Favorite</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="mains">
+          <div class="menu-item__icon">🍽️</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name" data-i18n="item-tacoplate-name">Taco Plate</h3>
+            <p class="menu-item__desc"  data-i18n="item-tacoplate-desc">A generous plate of tacos served with rice, beans, and all the fixings.</p>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="mains">
+          <div class="menu-item__icon">🫓</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name" data-i18n="item-burrito-name">Burritos</h3>
+            <p class="menu-item__desc"  data-i18n="item-burrito-desc">Packed with seasoned meat, rice, beans, cheese, sour cream, and pico de gallo — wrapped in a freshly made flour tortilla.</p>
+            <span class="menu-item__tag" data-i18n="tag-bestseller">Bestseller</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="mains">
+          <div class="menu-item__icon">🧀</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name" data-i18n="item-quesadilla-name">Quesadilla Platter</h3>
+            <p class="menu-item__desc"  data-i18n="item-quesadilla-desc">Crispy quesadillas loaded with melted cheese and your choice of protein, served with guacamole and sour cream.</p>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="mains">
+          <div class="menu-item__icon">🌯</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name" data-i18n="item-tortilla-name">Homemade Tortillas</h3>
+            <p class="menu-item__desc"  data-i18n="item-tortilla-desc">Pressed and cooked fresh daily — soft, warm, and perfect for any meal. Available by the dozen for take-home.</p>
+            <span class="menu-item__tag" data-i18n="tag-signature">Signature</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="mains">
+          <div class="menu-item__icon">🥖</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name" data-i18n="item-baked-name">Baked Goods</h3>
+            <p class="menu-item__desc"  data-i18n="item-baked-desc">Traditional Mexican baked goods made in-house. Ask us what's fresh today!</p>
+          </div>
+        </div>
+
+        <!-- DRINKS -->
+        <div class="menu-item" data-category="drinks" style="display:none">
+          <div class="menu-item__icon">🥤</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name" data-i18n="item-drinks-name">Mexican Fruit Drinks</h3>
+            <p class="menu-item__desc"  data-i18n="item-drinks-desc">Refreshing agua fresca made with real fruit — Jamaica, Horchata, Tamarindo, and seasonal flavors.</p>
+            <span class="menu-item__tag" data-i18n="tag-refreshing">Refreshing</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="drinks" style="display:none">
+          <div class="menu-item__icon">🍧</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name" data-i18n="item-snowcones-name">Mexican Snow Cones</h3>
+            <p class="menu-item__desc"  data-i18n="item-snowcones-desc">Finely shaved ice drenched in vibrant Mexican syrups — a classic summer treat with a south-of-the-border twist.</p>
+            <span class="menu-item__tag" data-i18n="tag-summer">Summer Treat</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="drinks" style="display:none">
+          <div class="menu-item__icon">🫙</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name" data-i18n="item-seasonal-name">Seasonal Specials</h3>
+            <p class="menu-item__desc"  data-i18n="item-seasonal-desc">Ask about our rotating seasonal drinks and desserts made with fresh, local ingredients when available.</p>
+          </div>
+        </div>
+
+        <!-- CATERING -->
+        <div class="menu-item" data-category="catering" style="display:none">
+          <div class="menu-item__icon">🎉</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name" data-i18n="item-event-name">Event Catering</h3>
+            <p class="menu-item__desc"  data-i18n="item-event-desc">From family reunions to corporate events, we bring the flavors of Guadalupe's to your gathering. Contact us for a custom quote.</p>
+            <span class="menu-item__tag" data-i18n="tag-available">Available</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="catering" style="display:none">
+          <div class="menu-item__icon">🌮</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name" data-i18n="item-tacobar-name">Taco Bar</h3>
+            <p class="menu-item__desc"  data-i18n="item-tacobar-desc">Set up a full DIY taco bar for your guests — includes tortillas, proteins, toppings, sides, and drinks. Perfect for large groups.</p>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="catering" style="display:none">
+          <div class="menu-item__icon">📦</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name" data-i18n="item-takehome-name">Take-Home Orders</h3>
+            <p class="menu-item__desc"  data-i18n="item-takehome-desc">Pre-order trays of burritos, tortillas, and other favorites to enjoy at home or take to a potluck. Call ahead to place your order.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="menu__cta">
+        <p data-i18n="menu-cta-text">Questions about the menu or dietary needs?</p>
+        <a href="tel:6054385562" class="btn btn--primary" data-i18n="menu-cta-btn">Call Us: (605) 438-5562</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <p class="section__eyebrow" data-i18n="reviews-eyebrow">What People Say</p>
+      <h2 class="section__title"  data-i18n="reviews-title">Customer Reviews</h2>
+
+      <div class="reviews__summary">
+        <div class="reviews__score">
+          <span class="reviews__big-num">4.6</span>
+          <div class="reviews__stars">★★★★★</div>
+          <span class="reviews__count" data-i18n="reviews-count">Based on 42+ reviews</span>
+        </div>
+        <div class="reviews__bars">
+          <div class="reviews__bar-row">
+            <span class="reviews__bar-label" data-i18n="bar-food">Food</span>
+            <div class="reviews__bar-track"><div class="reviews__bar-fill" style="width:96%"></div></div>
+            <span class="reviews__bar-val">4.8</span>
+          </div>
+          <div class="reviews__bar-row">
+            <span class="reviews__bar-label" data-i18n="bar-atmosphere">Atmosphere</span>
+            <div class="reviews__bar-track"><div class="reviews__bar-fill" style="width:100%"></div></div>
+            <span class="reviews__bar-val">5.0</span>
+          </div>
+          <div class="reviews__bar-row">
+            <span class="reviews__bar-label" data-i18n="bar-service">Service</span>
+            <div class="reviews__bar-track"><div class="reviews__bar-fill" style="width:92%"></div></div>
+            <span class="reviews__bar-val">4.6</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews__cards">
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text" data-i18n="review1">"The food was great and the service was exceptional! The street tacos are the best I've had in South Dakota."</p>
+          <div class="review-card__author">
+            <span class="review-card__avatar">A</span>
+            <div>
+              <strong>A. Customer</strong>
+              <span>May 2025 · Yelp</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text" data-i18n="review2">"Absolutely love this place! The homemade tortillas are incredible — fresh, warm, and soft. Nothing like it around here."</p>
+          <div class="review-card__author">
+            <span class="review-card__avatar">M</span>
+            <div>
+              <strong>M. Lopez</strong>
+              <span>TripAdvisor</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text" data-i18n="review3">"Best Mexican food in the area, hands down. The burritos are huge and packed with flavor. We keep coming back every week!"</p>
+          <div class="review-card__author">
+            <span class="review-card__avatar">J</span>
+            <div>
+              <strong>J. Williams</strong>
+              <span>Google Reviews</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <p class="section__eyebrow" data-i18n="gallery-eyebrow">Our Restaurant</p>
+      <h2 class="section__title"  data-i18n="gallery-title">Photo Gallery</h2>
+      <p class="section__subtitle" data-i18n="gallery-subtitle">A taste of the experience, before your first bite.</p>
+
+      <div class="gallery__grid" id="galleryGrid">
+        <div class="gallery__loading" id="galleryLoading">
+          <div class="gallery__spinner"></div>
+        </div>
+      </div>
+      <p class="gallery__empty" id="galleryEmpty" style="display:none" data-i18n="gallery-empty">
+        Photos coming soon — check back!
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== HOURS & LOCATION ===== -->
+  <section class="hours section" id="hours">
+    <div class="container">
+      <div class="hours__grid">
+        <div class="hours__card">
+          <p class="section__eyebrow" data-i18n="hours-eyebrow">When to Visit</p>
+          <h2 class="section__title"  data-i18n="hours-title">Hours of Operation</h2>
+          <table class="hours__table">
+            <tbody>
+              <tr>
+                <td data-i18n="day-mon">Monday</td>
+                <td>10:00 AM – 6:00 PM</td>
+                <td><span class="hours__open" data-i18n="label-open">Open</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="day-tue">Tuesday</td>
+                <td>10:00 AM – 6:00 PM</td>
+                <td><span class="hours__open" data-i18n="label-open">Open</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="day-wed">Wednesday</td>
+                <td>10:00 AM – 6:00 PM</td>
+                <td><span class="hours__open" data-i18n="label-open">Open</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="day-thu">Thursday</td>
+                <td>10:00 AM – 6:00 PM</td>
+                <td><span class="hours__open" data-i18n="label-open">Open</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="day-fri">Friday</td>
+                <td>10:00 AM – 6:00 PM</td>
+                <td><span class="hours__open" data-i18n="label-open">Open</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="day-sat">Saturday</td>
+                <td>10:00 AM – 2:00 PM</td>
+                <td><span class="hours__open" data-i18n="label-open">Open</span></td>
+              </tr>
+              <tr class="hours__row--closed">
+                <td data-i18n="day-sun">Sunday</td>
+                <td data-i18n="label-closed-word">Closed</td>
+                <td><span class="hours__closed" data-i18n="label-closed-word">Closed</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="hours__status" id="hoursStatus"></div>
+        </div>
+
+        <div class="hours__map-card">
+          <p class="section__eyebrow" data-i18n="loc-eyebrow">Where to Find Us</p>
+          <h2 class="section__title"  data-i18n="loc-title">Location</h2>
+          <div class="hours__address-block">
+            <div class="hours__address-icon">📍</div>
+            <div>
+              <strong>105 S Main St</strong>
+              <span>Milbank, SD 57252</span>
+              <span data-i18n="loc-inside">(Inside Milbank Mall)</span>
+            </div>
+          </div>
+          <a
+            href="https://www.google.com/maps/search/105+S+Main+St+Milbank+SD+57252"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--outline btn--full"
+            data-i18n="loc-directions"
+          >Get Directions on Google Maps</a>
+          <div class="hours__map-embed">
+            <iframe
+              title="Guadalupe's location map"
+              src="https://maps.google.com/maps?q=105+S+Main+St+Milbank+SD+57252&output=embed"
+              width="100%"
+              height="240"
+              style="border:0; border-radius:12px;"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="contact__bg"></div>
+    <div class="container contact__inner">
+      <p class="section__eyebrow" data-i18n="contact-eyebrow">Get in Touch</p>
+      <h2 class="section__title"  data-i18n="contact-title">Contact Us</h2>
+      <p class="section__subtitle" data-i18n="contact-subtitle">Questions? Catering request? We'd love to hear from you.</p>
+
+      <div class="contact__grid">
+        <a href="tel:6054385562" class="contact-card">
+          <span class="contact-card__icon">📞</span>
+          <strong data-i18n="contact-call">Call Us</strong>
+          <span>(605) 438-5562</span>
+        </a>
+        <a href="https://www.facebook.com/guadalupesmilbank" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <span class="contact-card__icon">💬</span>
+          <strong data-i18n="contact-fb">Facebook</strong>
+          <span data-i18n="contact-fb-sub">Message us on Facebook</span>
+        </a>
+        <div class="contact-card">
+          <span class="contact-card__icon">📍</span>
+          <strong data-i18n="contact-visit">Visit Us</strong>
+          <span>105 S Main St, Milbank, SD</span>
+        </div>
+        <div class="contact-card">
+          <span class="contact-card__icon">🎉</span>
+          <strong data-i18n="contact-catering">Catering</strong>
+          <span data-i18n="contact-catering-sub">Call to discuss your event</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">🌮 Guadalupe's</span>
+        <p data-i18n-html="footer-desc">Authentic, homemade Mexican cooking<br />in the heart of Milbank, South Dakota.</p>
+      </div>
+      <div class="footer__links">
+        <h4 data-i18n="footer-links-title">Quick Links</h4>
+        <ul>
+          <li><a href="#about"   data-i18n="nav-about">About</a></li>
+          <li><a href="#menu"    data-i18n="nav-menu">Menu</a></li>
+          <li><a href="#reviews" data-i18n="nav-reviews">Reviews</a></li>
+          <li><a href="#gallery" data-i18n="nav-gallery">Gallery</a></li>
+          <li><a href="#hours"   data-i18n="nav-hours">Hours</a></li>
+          <li><a href="#contact" data-i18n="nav-contact">Order / Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__social">
+        <h4 data-i18n="footer-social-title">Follow Us</h4>
+        <a
+          href="https://www.facebook.com/guadalupesmilbank"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer__fb"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          Facebook
+        </a>
+        <p class="footer__address">105 S Main St<br />Milbank, SD 57252<br />(605) 438-5562</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Guadalupe's Mexican Restaurant · Milbank, SD</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

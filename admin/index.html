@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guadalupe's — Admin Panel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+
+  <!-- ===== LOGIN SCREEN ===== -->
+  <div class="login-screen" id="loginScreen">
+    <div class="login-card">
+      <div class="login-card__logo">🌮</div>
+      <h1 class="login-card__title">Guadalupe's</h1>
+      <p class="login-card__sub">Admin Panel</p>
+
+      <form class="login-form" id="loginForm" novalidate>
+        <label class="field">
+          <span class="field__label">Password</span>
+          <input
+            class="field__input"
+            type="password"
+            id="passwordInput"
+            placeholder="Enter admin password"
+            autocomplete="current-password"
+            required
+          />
+        </label>
+        <p class="login-error" id="loginError"></p>
+        <button type="submit" class="btn btn--primary btn--full" id="loginBtn">
+          Sign In
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== ADMIN DASHBOARD ===== -->
+  <div class="dashboard" id="dashboard" style="display:none">
+
+    <!-- Header -->
+    <header class="dash-header">
+      <div class="dash-header__inner">
+        <div class="dash-header__brand">
+          <span class="dash-header__icon">🌮</span>
+          <span class="dash-header__title">Guadalupe's Admin</span>
+        </div>
+        <div class="dash-header__actions">
+          <a href="/" target="_blank" class="btn btn--ghost">View Site ↗</a>
+          <button class="btn btn--outline-red" id="logoutBtn">Log Out</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="dash-main">
+
+      <!-- Upload card -->
+      <section class="upload-card" id="uploadCard">
+        <h2 class="upload-card__title">Upload Photos</h2>
+
+        <form class="upload-form" id="uploadForm" novalidate>
+          <div class="drop-zone" id="dropZone">
+            <input type="file" id="fileInput" accept="image/*" multiple class="drop-zone__input" />
+            <div class="drop-zone__body">
+              <span class="drop-zone__icon">📷</span>
+              <p class="drop-zone__text">Drag &amp; drop photos here</p>
+              <p class="drop-zone__hint">or <button type="button" class="link-btn" id="browseBtn">browse files</button></p>
+              <p class="drop-zone__hint">JPG, PNG, GIF, WEBP · Max 10 MB each · Up to 20 at once</p>
+            </div>
+          </div>
+
+          <!-- Per-photo preview grid (shown after selection) -->
+          <div class="preview-grid" id="previewGrid" style="display:none"></div>
+
+          <p class="upload-error" id="uploadError"></p>
+
+          <button type="submit" class="btn btn--primary btn--full" id="uploadBtn" disabled>
+            Upload Photos
+          </button>
+        </form>
+      </section>
+
+      <!-- Stats bar -->
+      <div class="stats-bar">
+        <div class="stat">
+          <span class="stat__num" id="photoCount">—</span>
+          <span class="stat__label">Photos</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" id="lastUpload">—</span>
+          <span class="stat__label">Last Upload</span>
+        </div>
+      </div>
+
+      <!-- Photo grid -->
+      <section class="photo-section">
+        <div class="photo-section__header">
+          <h2>Photo Library</h2>
+          <p class="photo-section__hint">Click the trash icon to remove a photo. Changes are immediate.</p>
+        </div>
+
+        <div class="photo-grid" id="photoGrid">
+          <div class="loading-spinner" id="gridLoading">
+            <div class="spinner"></div>
+            <span>Loading photos…</span>
+          </div>
+        </div>
+
+        <p class="empty-state" id="emptyState" style="display:none">
+          📷 No photos yet. Upload your first one above!
+        </p>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Toast notifications -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
